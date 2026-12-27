@@ -2,7 +2,7 @@ import { SEARCH_ENGINE_CONFIG } from './engines';
 import type { SearchEngine } from '../lib/types';
 
 export const AI_OVERVIEW_HEADING =
-  /^(?:ai\s*overview|ai\s*概览|ai\s*摘要|ai\s*摘要由\s*ai\s*生成|ai\s*生成的摘要|ai-generated\s+overview|overview\s+generated\s+by\s+ai|ai\s*回答|ai\s*概览（实验性）)$/i;
+  /^(?:ai\s*overview|ai\s*概览|ai\s*摘要|ai\s*摘要由\s*ai\s*生成|ai\s*生成的摘要|ai-generated\s+overview|overview\s+generated\s+by\s+ai|ki-übersicht|vue\s+d'ensemble\s+par\s+ia|ai\s*による概要|ai\s*개요|vista\s+general\s+de\s+ia|visão\s+geral\s+de\s+ia|panoramica\s+ai|обзор\s+ai|ai\s*回答|ai\s*概览（实验性）)$/i;
 
 export function isAiOverviewHeading(text: string): boolean {
   return AI_OVERVIEW_HEADING.test(text.replace(/\s+/g, ' ').trim());
