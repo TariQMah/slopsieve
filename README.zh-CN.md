@@ -8,6 +8,9 @@
 
 [English](README.md) · [官网](https://xiaoyovo.top/slopsieve/) · [举报一个垃圾站点](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=report-slop.yml)
 
+> ⭐ **如果 SlopSieve 让你的搜索干净了一点，请给个 [star](https://github.com/xiaoy-ovo/slopsieve) —— 这能让下一个人看到它。**
+> 分享：[V2EX](https://www.v2ex.com/new) · [X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&text=Search%20is%20full%20of%20AI%20slop.%20So%20I%20made%20SlopSieve%3A%20a%20~70%20KB%20open-source%20extension%20that%20hides%20Google%20AI%20Overviews%2C%20blocks%20known%20AI%20content%20farms%20in%20search%2C%20and%20filters%20AI%20slop%20channels%20on%20YouTube.%20No%20account%2C%20no%20ads%2C%20no%20telemetry.)
+
 ![SlopSieve 效果](store/screenshots/01-search.png)
 
 ## 为什么还要再做一个小工具？
@@ -97,6 +100,16 @@ SlopSieve 自带一份小而精的社区名单 [`lists/community.json`](lists/co
 - [docs/LISTS.md](docs/LISTS.md) — 名单格式、收录标准、如何添加
 - [CONTRIBUTING.md](CONTRIBUTING.md) — 代码、测试和评审规则
 - [docs/LAUNCH.md](docs/LAUNCH.md) — 发布清单与文案
+- [launch/zh.md](launch/zh.md) — 可直接复制的中文宣传文案（V2EX / 即刻 / 小红书 / 知乎 / B 站等）
+
+## 帮忙让更多人看到
+
+SlopSieve 没有广告，也没有推广预算。如果它帮你省下了翻垃圾结果的时间：
+
+- ⭐ [给仓库一个 star](https://github.com/xiaoy-ovo/slopsieve) —— 下一个人就是通过它找到项目的。
+- 🗣 分享：[V2EX](https://www.v2ex.com/new) · [X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&text=Search%20is%20full%20of%20AI%20slop.%20So%20I%20made%20SlopSieve%3A%20a%20~70%20KB%20open-source%20extension%20that%20hides%20Google%20AI%20Overviews%2C%20blocks%20known%20AI%20content%20farms%20in%20search%2C%20and%20filters%20AI%20slop%20channels%20on%20YouTube.%20No%20account%2C%20no%20ads%2C%20no%20telemetry.) · [Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fxiaoy-ovo%2Fslopsieve&t=Show%20HN%3A%20SlopSieve%20%E2%80%93%20a%2070%20KB%20extension%20that%20hides%20AI%20Overviews%20and%20AI%20slop)
+- 📝 [带证据举报一个垃圾站或频道](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=report-slop.yml) —— 这是最有用的贡献。
+- 🐛 [反馈页面失效或误伤](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=bug.yml)。
 
 ## 开源协议
 

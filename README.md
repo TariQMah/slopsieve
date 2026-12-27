@@ -9,6 +9,9 @@
 
 **[简体中文](README.zh-CN.md)** · [Website](https://xiaoyovo.top/slopsieve/) · [Add a site to the list](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=report-slop.yml) · [Report a bug](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=bug.yml)
 
+> ⭐ **If SlopSieve makes your search cleaner, [star the repo](https://github.com/xiaoy-ovo/slopsieve) — it helps the next person find it.**
+> Share: [X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&text=Search%20is%20full%20of%20AI%20slop.%20So%20I%20made%20SlopSieve%3A%20a%20~70%20KB%20open-source%20extension%20that%20hides%20Google%20AI%20Overviews%2C%20blocks%20known%20AI%20content%20farms%20in%20search%2C%20and%20filters%20AI%20slop%20channels%20on%20YouTube.%20No%20account%2C%20no%20ads%2C%20no%20telemetry.) · [Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fxiaoy-ovo%2Fslopsieve&t=Show%20HN%3A%20SlopSieve%20%E2%80%93%20a%2070%20KB%20extension%20that%20hides%20AI%20Overviews%20and%20AI%20slop) · [Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&title=I%20built%20a%20free%2C%20open-source%20extension%20that%20hides%20AI%20Overviews%2C%20AI%20content%20farms%20in%20search%2C%20and%20AI%20slop%20channels%20on%20YouTube)
+
 ![SlopSieve in action](store/screenshots/01-search.png)
 
 ## Why another blocker?
@@ -137,6 +140,17 @@ The best contribution is a **well-evidenced list entry**. Open the [report form]
 - [docs/LAUNCH.md](docs/LAUNCH.md) — launch checklist and copy
 
 A clean scan is not proof of anything. SlopSieve stays honest: list matches are human decisions, not automated verdicts.
+
+## Help SlopSieve reach more people
+
+SlopSieve has no ads and no marketing budget. If it saved you a search page:
+
+- ⭐ [Star the repo](https://github.com/xiaoy-ovo/slopsieve) — stars are how the next person finds it.
+- 🗣 Share it: [X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&text=Search%20is%20full%20of%20AI%20slop.%20So%20I%20made%20SlopSieve%3A%20a%20~70%20KB%20open-source%20extension%20that%20hides%20Google%20AI%20Overviews%2C%20blocks%20known%20AI%20content%20farms%20in%20search%2C%20and%20filters%20AI%20slop%20channels%20on%20YouTube.%20No%20account%2C%20no%20ads%2C%20no%20telemetry.) · [Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fxiaoy-ovo%2Fslopsieve&t=Show%20HN%3A%20SlopSieve%20%E2%80%93%20a%2070%20KB%20extension%20that%20hides%20AI%20Overviews%20and%20AI%20slop) · [Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fxiaoyovo.top%2Fslopsieve%2F&title=I%20built%20a%20free%2C%20open-source%20extension%20that%20hides%20AI%20Overviews%2C%20AI%20content%20farms%20in%20search%2C%20and%20AI%20slop%20channels%20on%20YouTube) · [V2EX](https://www.v2ex.com/new)
+- 📝 [Add a slop site or channel](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=report-slop.yml) with public evidence — that is the most useful contribution.
+- 🐛 [Report a broken layout](https://github.com/xiaoy-ovo/slopsieve/issues/new?template=bug.yml) when a search engine or YouTube changes its markup.
+
+Ready-to-post launch copy (中文 + English): [launch/zh.md](launch/zh.md) · [launch/en.md](launch/en.md) · prefilled share links: [launch/links.md](launch/links.md).
 
 ## License
 
