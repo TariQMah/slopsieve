@@ -32,6 +32,12 @@
 
 ### Chrome / Edge（开发者模式，30 秒）
 
+> **国内下载慢？** 用加速镜像（第三方，可能失效；文件与 Release 相同，可用 SHA256 校验）：
+> [Chrome/Edge 包](https://gh-proxy.com/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-chrome.zip) ·
+> [Firefox 包](https://gh-proxy.com/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-firefox.zip) ·
+> [备用镜像](https://ghproxy.net/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-chrome.zip)
+> 也可以直接用仓库里的 `downloads/` 目录。
+
 1. 在 [Releases](https://github.com/xiaoy-ovo/slopsieve/releases) 下载 `slopsieve-1.0.0-chrome.zip` 并解压。
 2. 打开 `chrome://extensions`（或 `edge://extensions`），打开右上角的 **开发者模式**。
 3. 点击 **加载已解压的扩展程序**，选择解压后包含 `manifest.json` 的文件夹。

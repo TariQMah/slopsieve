@@ -33,6 +33,11 @@ No account. No server. No ads. No telemetry. No "AI detection" black box. Just a
 
 ### Chrome / Edge (developer mode, 30 seconds)
 
+> **GitHub slow from your network?** Mirrors of the same v1.0.0 files (third-party proxies, may go away; verify with `SHA256SUMS.txt`):
+> [Chrome/Edge zip](https://gh-proxy.com/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-chrome.zip) ·
+> [Firefox zip](https://gh-proxy.com/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-firefox.zip) ·
+> [backup mirror](https://ghproxy.net/https://github.com/xiaoy-ovo/slopsieve/releases/download/v1.0.0/slopsieve-1.0.0-chrome.zip)
+
 1. Download `slopsieve-1.0.0-chrome.zip` from [Releases](https://github.com/xiaoy-ovo/slopsieve/releases) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and select the unzipped folder containing `manifest.json`.

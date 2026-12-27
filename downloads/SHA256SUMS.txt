@@ -1,0 +1,2 @@
+71a7ea4601da6a1d1b762f947c15112f7f290c93dd615c4ec07348bb5ff0f48f  slopsieve-1.0.0-chrome.zip
+ea8a239d42ebea001adda96b23dde7708b456d7b1d1189aad7fd54e3bdbd6a89  slopsieve-1.0.0-firefox.zip
