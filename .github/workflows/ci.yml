@@ -39,6 +39,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run build
       - run: npm run test:e2e
+        env:
+          E2E_HEADLESS: '1'
       - uses: actions/upload-artifact@v4
         if: always()
         with:

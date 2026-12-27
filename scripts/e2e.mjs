@@ -24,6 +24,8 @@ const chrome = spawn(
     '--lang=en-US',
     '--accept-lang=en-US',
     '--window-size=1300,860',
+    ...(process.env.E2E_HEADLESS === '1' ? ['--headless=new'] : []),
+    ...(process.platform === 'linux' ? ['--no-sandbox', '--disable-dev-shm-usage'] : []),
     'about:blank',
   ],
   { stdio: 'ignore' },
