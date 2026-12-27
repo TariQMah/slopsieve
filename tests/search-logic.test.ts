@@ -30,6 +30,10 @@ describe('search page helpers', () => {
     expect(isAiOverviewHeading('AI 概览')).toBe(true);
     expect(isAiOverviewHeading('AI 摘要')).toBe(true);
     expect(isAiOverviewHeading('AI is changing search')).toBe(false);
+    expect(isAiOverviewHeading('KI-Übersicht')).toBe(true);
+    expect(isAiOverviewHeading('AI による概要')).toBe(true);
+    expect(isAiOverviewHeading('AI 개요')).toBe(true);
+    expect(isAiOverviewHeading('Vista general de IA')).toBe(true);
     expect(isAiOverviewHeading('Overview of AI')).toBe(false);
   });
 
