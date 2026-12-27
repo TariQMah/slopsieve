@@ -1,0 +1,4 @@
+/* Elements hidden by content scripts. Kept as one class so "Show" can restore them. */
+.slopsieve-hidden {
+  display: none !important;
+}

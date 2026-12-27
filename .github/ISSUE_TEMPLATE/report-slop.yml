@@ -1,0 +1,63 @@
+name: Report AI slop
+description: Report a site, page, or YouTube channel that is mostly mass-produced AI content.
+title: '[Slop report] '
+labels: ['slop-report', 'needs-review']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep search clean. Please read the [list criteria](https://github.com/xiaoy-ovo/slopsieve/blob/main/docs/LISTS.md) first.
+
+        **Evidence is required.** Reports without a public evidence link will be closed. Prefer the smallest scope: a path or account over a whole domain.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you reporting?
+      options:
+        - A website / content farm (whole domain)
+        - A path or account on a larger platform (e.g. medium.com/@account)
+        - A YouTube channel
+        - A single page or article
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: input
+    id: channel
+    attributes:
+      label: Channel ID or handle (YouTube only)
+      placeholder: UCxxxxxxxxxxxxxxxxxxxxxx or @handle
+    validations:
+      required: false
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why should it be listed?
+      description: Be specific. What behavior did you observe, and how much of the site/channel is affected?
+      placeholder: Most articles use synthetic narration and generic filler; examples…
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence
+      description: Links to screenshots, mirrors, independent write-ups, or specific examples. At least one http(s) link.
+      placeholder: |
+        - https://…
+        - https://…
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This is not simply content I disagree with, and not a site that merely covers or discusses AI.
+          required: true
+        - label: The evidence is public and does not contain personal data or private information.
+          required: true

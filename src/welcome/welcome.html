@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SlopSieve</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="welcome.css" />
+  </head>
+  <body class="welcome-body">
+    <main class="welcome-shell">
+      <section class="w-hero">
+        <div class="w-hero-top">
+          <div class="brand brand-on-ink">
+            <img src="icons/icon-32.png" alt="" width="28" height="28" />
+            <span data-i18n="extName">SlopSieve</span>
+          </div>
+          <span class="chip w-version" id="versionChip">v1.0.0</span>
+        </div>
+        <div class="w-hero-copy">
+          <p class="eyebrow w-eyebrow">One switch. A quieter web.</p>
+          <h1 data-i18n="welcomeHeading">The web, minus the slop.</h1>
+          <p class="w-lead" data-i18n="welcomeLead"></p>
+        </div>
+        <div class="w-art" aria-hidden="true">
+          <svg viewBox="0 0 420 330" role="presentation">
+            <circle cx="78" cy="50" r="15" fill="#FF5C35" />
+            <circle cx="126" cy="88" r="8" fill="#FF5C35" opacity="0.7" />
+            <circle cx="326" cy="56" r="10" fill="#FF5C35" opacity="0.8" />
+            <circle cx="360" cy="104" r="6" fill="#FF5C35" opacity="0.55" />
+            <path d="M62 108h296L244 222v76l-68 28v-104L62 108Z" fill="#C8F53F" />
+            <circle cx="146" cy="140" r="7" fill="#14150F" />
+            <circle cx="210" cy="140" r="7" fill="#14150F" />
+            <circle cx="274" cy="140" r="7" fill="#14150F" />
+            <circle cx="184" cy="310" r="6" fill="#C8F53F" opacity="0.95" />
+            <circle cx="252" cy="324" r="4" fill="#C8F53F" opacity="0.7" />
+            <circle cx="115" cy="302" r="4" fill="#C8F53F" opacity="0.55" />
+            <path d="M84 268c24 10 38 22 46 36" fill="none" stroke="#C8F53F" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+            <path d="M336 268c-18 9-30 20-38 34" fill="none" stroke="#C8F53F" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+          </svg>
+        </div>
+        <p class="w-hero-foot" data-i18n="aboutNoTelemetry"></p>
+      </section>
+
+      <section class="w-body">
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num mono">01</span>
+            <div>
+              <h2 data-i18n="welcomeStepOneTitle"></h2>
+              <p data-i18n="welcomeStepOneDesc"></p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num mono">02</span>
+            <div>
+              <h2 data-i18n="welcomeStepTwoTitle"></h2>
+              <p data-i18n="welcomeStepTwoDesc"></p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num mono">03</span>
+            <div>
+              <h2 data-i18n="welcomeStepThreeTitle"></h2>
+              <p data-i18n="welcomeStepThreeDesc"></p>
+            </div>
+          </li>
+        </ol>
+
+        <section class="w-lists card" aria-labelledby="listsHeading">
+          <div class="w-lists-head">
+            <h2 id="listsHeading" data-i18n="welcomeListsHeading"></h2>
+            <span class="chip" id="listCount"></span>
+          </div>
+          <div id="listRows" class="list-rows" aria-live="polite"></div>
+          <p id="listStatus" class="w-list-status muted"></p>
+        </section>
+
+        <div class="callout pin-callout">
+          <div class="pin-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M8 3h8l-1.5 6 3.5 3v2H6v-2l3.5-3L8 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              <path d="M12 14v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h2 data-i18n="welcomePinTitle"></h2>
+            <p data-i18n="welcomePinDesc"></p>
+          </div>
+        </div>
+
+        <div class="w-actions">
+          <button class="btn btn-primary" id="start" type="button" data-i18n="welcomeStart"></button>
+          <button class="btn" id="openSettings" type="button" data-i18n="welcomeOpenSettings"></button>
+        </div>
+      </section>
+    </main>
+    <script src="welcome.js"></script>
+  </body>
+</html>

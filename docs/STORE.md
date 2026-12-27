@@ -1,0 +1,114 @@
+# Store listing kit
+
+Copy for Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. Keep claims modest — no "blocks all AI" and no "100% accurate detection".
+
+## Names
+
+- **Name:** SlopSieve
+- **Short name (12 chars):** SlopSieve
+- **Tagline / summary (132 chars max):**
+  `Hide AI Overviews, block known AI slop in search, and filter AI content farms on YouTube. Local, open source, no telemetry.`
+
+## Descriptions
+
+### English (short)
+
+SlopSieve is a tiny, free browser extension that hides Google AI Overviews, hides known AI content farms from search results, and filters AI slop channels on YouTube.
+
+- One switch, three jobs. Works on Google, Bing, DuckDuckGo, Brave, Startpage, Ecosia, Qwant, Mojeek, Yandex and Kagi.
+- Public, human-reviewed lists. Every SlopSieve Community entry has a public evidence link.
+- Allow rules beat everything. Reveal hidden items with one click; nothing blocks direct visits.
+- No account, no ads, no analytics, no SlopSieve server. About 70 KB zipped.
+- Not an AI detector. List matches are human decisions; the popup only shows explicit disclosure language when a page states it.
+- Open source (MIT). Interface in English and Simplified Chinese.
+
+### English (detailed)
+
+**The web, minus the slop.**
+
+Search results are filling up with mass-produced AI content: generic tutorials, content farms built to capture clicks, and AI answers that push real pages down. SlopSieve is a small, local tool to push back.
+
+**What it does**
+
+1. **Google AI Overviews** — removes AI answer boxes from Google search results. Best-effort; Google changes its markup often.
+2. **Search slop** — hides results from sites on your enabled lists: Google, Bing, DuckDuckGo, Brave, Startpage, Ecosia, Qwant, Mojeek, Yandex and Kagi.
+3. **YouTube slop** — hides videos from listed AI content farm channels in home, search, sidebars and channel pages. Optional: hide Shorts shelves too.
+
+**Built to be trusted**
+
+- Lists are public and readable. SlopSieve ships one small community list; larger lists (AI Content Farm Blocklist, AiSList) are fetched directly from their maintainers and keep their own licenses.
+- Every hidden item can be restored with one click, and you can allowlist any site or channel forever.
+- No accounts, no telemetry, no ads, no server. The counter is local and stores numbers only.
+- No broad host permissions at install. Custom list hosts require your explicit permission.
+- MIT licensed code. Interface in English and Simplified Chinese.
+
+**What it is not**
+
+SlopSieve is not an AI detector and does not scan pages for "AI-ness". A listing is a human decision with public evidence. Blocking a site hides it in search results only — direct visits always work.
+
+**Open source**
+
+Source, list contribution guide and issue tracker: https://github.com/xiaoy-ovo/slopsieve
+
+### 简体中文
+
+SlopSieve 是一个轻量、免费的浏览器扩展：隐藏 Google AI 摘要，屏蔽搜索结果中的 AI 垃圾网站，过滤 YouTube 上的 AI 内容农场。
+
+- 一个开关，三件事。支持 Google、Bing、DuckDuckGo、Brave、Startpage、Ecosia、Qwant、Mojeek、Yandex 和 Kagi。
+- 公开、人工审核的名单，每条社区条目都带公开证据。
+- 允许规则永远优先；隐藏内容一键恢复；绝不阻止直接访问。
+- 无账号、无广告、无统计、无 SlopSieve 服务器。压缩包约 70 KB。
+- 不做 AI 检测器。名单命中是人的决定；弹窗只提示页面自己写明的 AI 披露措辞。
+- 代码 MIT 开源，中英双语界面。
+
+## Category & properties
+
+- Category: Productivity (or Accessibility for stores that prefer it)
+- Language: English, Chinese (Simplified)
+- Website: https://xiaoy-ovo.github.io/slopsieve/
+- Support: https://github.com/xiaoy-ovo/slopsieve/issues
+- Privacy policy: https://github.com/xiaoy-ovo/slopsieve/blob/main/PRIVACY.md
+
+## Permission justifications (Chrome Web Store)
+
+| Permission | Justification |
+| --- | --- |
+| `storage` | Store settings, list caches, custom rules and local counters. |
+| `unlimitedStorage` | Keep large community lists cached locally without eviction. |
+| `alarms` | Refresh lists on a 24-hour schedule. |
+| `activeTab` | Read the current tab's URL and page only when the user opens the popup. |
+| `scripting` | Run a local page check in the active tab when the user opens the popup on an unsupported page. |
+| Host permission: search engines | Hide matching search results and Google AI Overviews. |
+| Host permission: YouTube | Hide videos from listed channels and Shorts shelves. |
+| Host permission: raw.githubusercontent.com, cdn.jsdelivr.net | Download public list files. |
+| Optional host permissions (`https://*/*`) | Requested one host at a time only when the user adds a custom list URL. |
+
+## Remote code
+
+None. Lists are data only; all executable code is bundled in the extension package.
+
+## Data usage disclosures
+
+- Does not collect or use personally identifiable information, health, financial, authentication, personal communications, location, web history, user activity, or website content.
+- Data is not sold, not transferred to third parties, not used for creditworthiness or lending, and not used for purposes unrelated to the single purpose.
+- Settings and counters stay in local extension storage and are not transmitted.
+
+## Screenshots to upload (1280×800 or 640×400)
+
+Generated by `npm run test:e2e` into `store/screenshots/`:
+
+1. `01-search.png` — Google search page with AI Overview and two slop results hidden, plus the toast.
+2. `02-options.png` — Settings, General tab.
+3. `05-lists.png` — Settings, Lists tab showing sources, licenses and entry counts.
+4. `03-welcome.png` — First-run welcome page.
+5. `04-popup.png` — Toolbar popup (372×600; crop or place on a 1280×800 canvas).
+
+Store icon: `assets/icons/icon-128.png` (128×128 PNG).
+
+## Promotional text (440 chars max, optional)
+
+One switch. No accounts. No telemetry. SlopSieve hides Google AI Overviews, blocks known AI slop sites in search, and filters AI content farms on YouTube — using public, human-reviewed lists with evidence. Free and open source.
+
+## Review notes for store reviewers
+
+SlopSieve has a single purpose: hide search results, AI Overviews and YouTube videos that match user-controlled block lists. It does not collect browsing data. The extension works offline using the bundled community list; network requests only fetch list files. Test steps: load the extension, search `linux firewall` on Google (first-party samples in `lists/community.json` include `linuxsecurity.com`), and confirm that results from that domain are hidden and restorable with the Show button.

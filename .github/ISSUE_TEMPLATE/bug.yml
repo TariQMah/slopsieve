@@ -1,0 +1,49 @@
+name: Bug report
+description: Something is broken, or a site got hidden by mistake.
+title: '[Bug] '
+labels: ['bug', 'needs-triage']
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Search results on a search engine
+        - Google AI Overviews
+        - YouTube
+        - Popup / settings page
+        - List update / a list failed to load
+        - A site or channel was hidden by mistake
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or site
+      description: Do not paste private URLs. A search engine name and country are enough if the page is private.
+      placeholder: Google (zh-CN) / YouTube / example.com
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead? Screenshots are welcome.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SlopSieve version
+      placeholder: 1.0.0
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 159 / Edge 159 / Firefox 150
+  - type: checkboxes
+    id: data
+    attributes:
+      label: Privacy
+      options:
+        - label: My report does not contain private URLs, tokens, or personal data.
+          required: true

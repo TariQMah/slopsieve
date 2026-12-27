@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add a site or channel to the list
+    url: https://github.com/xiaoy-ovo/slopsieve/issues/new?template=report-slop.yml
+    about: Report AI slop with public evidence.
+  - name: Privacy policy
+    url: https://github.com/xiaoy-ovo/slopsieve/blob/main/PRIVACY.md
+    about: What SlopSieve stores and what it never sends.

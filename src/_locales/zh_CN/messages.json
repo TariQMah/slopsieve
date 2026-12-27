@@ -1,0 +1,515 @@
+{
+  "extName": {
+    "message": "SlopSieve"
+  },
+  "extDescription": {
+    "message": "隐藏 Google AI 摘要、屏蔽搜索结果中的 AI 垃圾网站、过滤 YouTube 上的 AI 内容农场。本地运行，开源，无遥测。"
+  },
+  "actionTitle": {
+    "message": "SlopSieve — 筛掉 AI 垃圾"
+  },
+  "statusOn": {
+    "message": "筛子已开启"
+  },
+  "statusOff": {
+    "message": "筛子已关闭"
+  },
+  "statusOnDesc": {
+    "message": "浏览时自动隐藏垃圾内容。"
+  },
+  "statusOffDesc": {
+    "message": "休息一下，当前不隐藏任何内容。"
+  },
+  "thisPage": {
+    "message": "当前页面"
+  },
+  "pageTypeSearch": {
+    "message": "搜索结果"
+  },
+  "pageTypeYoutube": {
+    "message": "YouTube"
+  },
+  "pageTypeSite": {
+    "message": "站点检查"
+  },
+  "pageTypeOther": {
+    "message": "页面"
+  },
+  "hiddenSummary": {
+    "message": "筛子已在当前页面隐藏 {COUNT} 项垃圾内容"
+  },
+  "hiddenSummaryOne": {
+    "message": "筛子已在当前页面隐藏 1 项垃圾内容"
+  },
+  "nothingHidden": {
+    "message": "这里暂时没有隐藏任何内容。"
+  },
+  "siteListedBy": {
+    "message": "由 {SOURCE} 收录"
+  },
+  "siteAllowed": {
+    "message": "你已允许此站点出现在搜索中。"
+  },
+  "siteClean": {
+    "message": "不在任何垃圾站点名单中。"
+  },
+  "channelListedBy": {
+    "message": "此频道由 {SOURCE} 收录"
+  },
+  "channelAllowed": {
+    "message": "你已允许此频道。"
+  },
+  "channelClean": {
+    "message": "此频道不在名单中。"
+  },
+  "showHidden": {
+    "message": "显示隐藏内容"
+  },
+  "hideAgain": {
+    "message": "重新隐藏"
+  },
+  "blockSite": {
+    "message": "屏蔽此站点"
+  },
+  "allowSite": {
+    "message": "允许此站点"
+  },
+  "blockChannel": {
+    "message": "屏蔽此频道"
+  },
+  "allowChannel": {
+    "message": "允许此频道"
+  },
+  "reportSlop": {
+    "message": "举报垃圾内容"
+  },
+  "copyReport": {
+    "message": "复制举报内容"
+  },
+  "reportCopied": {
+    "message": "举报内容已复制到剪贴板"
+  },
+  "reportCopyFailed": {
+    "message": "复制失败，请改用“举报垃圾内容”。"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "updateLists": {
+    "message": "更新名单"
+  },
+  "updatingLists": {
+    "message": "正在更新名单…"
+  },
+  "listsNever": {
+    "message": "名单尚未下载"
+  },
+  "listsFailed": {
+    "message": "{COUNT} 个名单更新失败"
+  },
+  "statsTotal": {
+    "message": "累计筛掉 {COUNT} 项垃圾内容"
+  },
+  "statsTotalOne": {
+    "message": "累计筛掉 1 项垃圾内容"
+  },
+  "quickSwitches": {
+    "message": "快捷开关"
+  },
+  "toggleOverviews": {
+    "message": "AI 摘要"
+  },
+  "toggleSearch": {
+    "message": "搜索垃圾"
+  },
+  "toggleYoutube": {
+    "message": "YouTube 频道"
+  },
+  "toggleShorts": {
+    "message": "Shorts"
+  },
+  "footerNote": {
+    "message": "无账号 · 无遥测 · 不上传页面"
+  },
+  "pageChecking": {
+    "message": "正在检查此页面…"
+  },
+  "disclosureFound": {
+    "message": "发现 AI 披露措辞"
+  },
+  "disclosureNone": {
+    "message": "未发现明确的 AI 披露措辞。"
+  },
+  "metaFound": {
+    "message": "发现与 AI 相关的 meta 标签"
+  },
+  "probePrivacy": {
+    "message": "只有打开弹窗时才会检查当前页面。"
+  },
+  "toastHidden": {
+    "message": "筛子在这里隐藏了 {COUNT} 项垃圾内容"
+  },
+  "toastHiddenOne": {
+    "message": "筛子在这里隐藏了 1 项垃圾内容"
+  },
+  "toastShow": {
+    "message": "显示"
+  },
+  "toastHideAgain": {
+    "message": "重新隐藏"
+  },
+  "toastClose": {
+    "message": "关闭"
+  },
+  "channelBanner": {
+    "message": "此频道在 SlopSieve 名单中。"
+  },
+  "optionsTitle": {
+    "message": "SlopSieve 设置"
+  },
+  "navGeneral": {
+    "message": "通用"
+  },
+  "navLists": {
+    "message": "名单"
+  },
+  "navRules": {
+    "message": "我的规则"
+  },
+  "navAbout": {
+    "message": "关于"
+  },
+  "sectionHide": {
+    "message": "要隐藏什么"
+  },
+  "sectionUpdates": {
+    "message": "名单更新"
+  },
+  "sectionStats": {
+    "message": "本地计数"
+  },
+  "settingEnabledLabel": {
+    "message": "启用筛子"
+  },
+  "settingEnabledDesc": {
+    "message": "总开关。关闭后不做任何隐藏。"
+  },
+  "settingOverviewsLabel": {
+    "message": "隐藏 Google AI 摘要"
+  },
+  "settingOverviewsDesc": {
+    "message": "移除 Google 搜索结果中的 AI 生成答案卡片。尽力而为：Google 经常调整页面结构。"
+  },
+  "settingSearchLabel": {
+    "message": "在搜索结果中屏蔽垃圾站点"
+  },
+  "settingSearchDesc": {
+    "message": "在 Google、Bing、DuckDuckGo、Brave、Startpage、Ecosia、Qwant、Mojeek、Yandex 和 Kagi 上隐藏启用名单中的站点。"
+  },
+  "settingYoutubeLabel": {
+    "message": "过滤 YouTube 垃圾内容"
+  },
+  "settingYoutubeDesc": {
+    "message": "在首页、搜索、侧栏和频道页隐藏启用名单中的频道视频。"
+  },
+  "settingShortsLabel": {
+    "message": "隐藏 YouTube Shorts 货架"
+  },
+  "settingShortsDesc": {
+    "message": "附加开关：让 YouTube 首页和订阅页更安静。"
+  },
+  "settingToastLabel": {
+    "message": "显示页面内提示"
+  },
+  "settingToastDesc": {
+    "message": "隐藏内容时显示一张小卡片，并带有“显示”按钮。"
+  },
+  "settingLabelsLabel": {
+    "message": "显示页面检查标签"
+  },
+  "settingLabelsDesc": {
+    "message": "在弹窗中显示当前页面里发现的明确 AI 披露措辞。仅供参考。"
+  },
+  "settingLabelsNote": {
+    "message": "SlopSieve 不是 AI 检测器。标签只报告明确的披露措辞，不会据此判定页面是垃圾内容。"
+  },
+  "updateNow": {
+    "message": "立即更新名单"
+  },
+  "updateHelp": {
+    "message": "名单每 24 小时自动更新。每个名单保留自己的许可证和来源。"
+  },
+  "statsLabel": {
+    "message": "已隐藏条目"
+  },
+  "statsNote": {
+    "message": "仅在本机计数。不保存页面 URL、标题或搜索词。"
+  },
+  "resetStats": {
+    "message": "重置计数"
+  },
+  "resetStatsConfirm": {
+    "message": "确定重置本地计数吗？此操作无法撤销。"
+  },
+  "listsHeading": {
+    "message": "名单来源"
+  },
+  "listsHelp": {
+    "message": "名单是纯文本或 JSON，直接从维护者处获取。信任哪些名单由你决定；第三方名单保留各自的许可证。"
+  },
+  "listEntries": {
+    "message": "{COUNT} 条规则"
+  },
+  "listNever": {
+    "message": "尚未下载"
+  },
+  "listLicense": {
+    "message": "许可证：{LICENSE}"
+  },
+  "listBundled": {
+    "message": "可用内置备用数据"
+  },
+  "listRemove": {
+    "message": "移除"
+  },
+  "listRemoveConfirm": {
+    "message": "移除此自定义名单？"
+  },
+  "listRefresh": {
+    "message": "刷新"
+  },
+  "listOn": {
+    "message": "开"
+  },
+  "listOff": {
+    "message": "关"
+  },
+  "addListHeading": {
+    "message": "添加自定义名单"
+  },
+  "addListHelp": {
+    "message": "粘贴一个 HTTPS 地址：支持 uBlacklist、uBlock 域名规则、AiSList 风格的频道列表，或 SlopSieve JSON 名单。"
+  },
+  "addListName": {
+    "message": "名称"
+  },
+  "addListUrl": {
+    "message": "名单地址"
+  },
+  "addListButton": {
+    "message": "添加名单"
+  },
+  "addListAdded": {
+    "message": "名单已添加，正在获取…"
+  },
+  "addListFailed": {
+    "message": "添加名单失败。"
+  },
+  "addListBadUrl": {
+    "message": "请输入有效的 HTTPS 地址。"
+  },
+  "addListPermission": {
+    "message": "SlopSieve 需要访问该域名的权限。请允许后重试。"
+  },
+  "addListDuplicate": {
+    "message": "相同地址的名单已存在。"
+  },
+  "rulesHeading": {
+    "message": "我的规则"
+  },
+  "rulesHelp": {
+    "message": "每行一条规则。允许规则始终优先。在这里屏蔽站点只会隐藏搜索结果，不会阻止直接访问。"
+  },
+  "rulesBlockedDomains": {
+    "message": "额外要在搜索中隐藏的站点"
+  },
+  "rulesAllowedDomains": {
+    "message": "始终允许的站点"
+  },
+  "rulesBlockedChannels": {
+    "message": "要隐藏的 YouTube 频道"
+  },
+  "rulesAllowedChannels": {
+    "message": "始终允许的 YouTube 频道"
+  },
+  "rulesDomainsHelp": {
+    "message": "示例：example.com 或 medium.com/@account"
+  },
+  "rulesChannelsHelp": {
+    "message": "示例：@channelhandle 或 UCxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "rulesAllowWins": {
+    "message": "允许规则会覆盖所有名单和屏蔽规则。"
+  },
+  "rulesSave": {
+    "message": "保存规则"
+  },
+  "rulesSaved": {
+    "message": "规则已保存"
+  },
+  "rulesSaveFailed": {
+    "message": "保存规则失败。"
+  },
+  "dataHeading": {
+    "message": "你的数据"
+  },
+  "exportData": {
+    "message": "导出设置"
+  },
+  "importData": {
+    "message": "导入设置"
+  },
+  "importFailed": {
+    "message": "这不是有效的 SlopSieve 设置文件。"
+  },
+  "importDone": {
+    "message": "设置已导入。"
+  },
+  "aboutHeading": {
+    "message": "关于 SlopSieve"
+  },
+  "aboutText1": {
+    "message": "互联网正在被批量生产、低质量的 AI 内容淹没。SlopSieve 是一个本地运行的小工具，帮你把位置抢回来：读取公开的社区名单，隐藏搜索结果中命中的站点，过滤名单中的 YouTube 频道，并移除 Google 的 AI 摘要。"
+  },
+  "aboutText2": {
+    "message": "它刻意不做 AI 检测器。名单命中是一个有公开证据的人类决定，完整名单随时可以查看。"
+  },
+  "aboutPrivacy": {
+    "message": "隐私：无账号、无统计、无遥测、不上传页面。只会从 GitHub 下载名单；举报需要你自己提交到 GitHub Issues。"
+  },
+  "aboutLicense": {
+    "message": "SlopSieve 代码采用 MIT 许可证。推荐的第三方名单保留各自许可证（GPL-3.0、CC BY-NC 4.0）。"
+  },
+  "aboutVersion": {
+    "message": "版本"
+  },
+  "aboutViewSource": {
+    "message": "查看源码"
+  },
+  "aboutViewLists": {
+    "message": "名单贡献指南"
+  },
+  "aboutNoTelemetry": {
+    "message": "无遥测 · 无服务器 · 无账号"
+  },
+  "welcomeHeading": {
+    "message": "把互联网，筛干净一点。"
+  },
+  "welcomeLead": {
+    "message": "SlopSieve 会隐藏 AI 摘要、过滤名单中的 AI 垃圾站点和 YouTube 频道，其余时间安静地待在浏览器里。所有处理都在本地完成。"
+  },
+  "welcomeStepOneTitle": {
+    "message": "一个开关，三件事"
+  },
+  "welcomeStepOneDesc": {
+    "message": "隐藏 Google AI 摘要、从搜索结果中移除垃圾站点、过滤 YouTube 上的 AI 内容农场。"
+  },
+  "welcomeStepTwoTitle": {
+    "message": "名单是公开可读的"
+  },
+  "welcomeStepTwoDesc": {
+    "message": "每条规则都来自有来源、有许可证的公开名单。你可以随时停用、加入允许名单，或添加自己的名单。"
+  },
+  "welcomeStepThreeTitle": {
+    "message": "什么都不离开浏览器"
+  },
+  "welcomeStepThreeDesc": {
+    "message": "无账号、无服务器、无遥测。SlopSieve 只下载名单文件，并在本地显示计数。"
+  },
+  "welcomeListsHeading": {
+    "message": "推荐名单"
+  },
+  "welcomeListsLoading": {
+    "message": "正在获取名单…"
+  },
+  "welcomeListsDone": {
+    "message": "名单已就绪。"
+  },
+  "welcomeListsFailed": {
+    "message": "部分名单获取失败。内置名单仍可使用，SlopSieve 会自动重试。"
+  },
+  "welcomePinTitle": {
+    "message": "把 SlopSieve 固定到工具栏"
+  },
+  "welcomePinDesc": {
+    "message": "点击浏览器工具栏的拼图图标，把 SlopSieve 固定住。之后在任何搜索页或 YouTube 打开它，就能看到它做了什么。"
+  },
+  "welcomeOpenSettings": {
+    "message": "打开设置"
+  },
+  "welcomeStart": {
+    "message": "开始浏览"
+  },
+  "welcomeSkip": {
+    "message": "跳过"
+  },
+  "sourceCustom": {
+    "message": "你的规则"
+  },
+  "stopAllowing": {
+    "message": "取消允许"
+  },
+  "updateDone": {
+    "message": "名单已更新"
+  },
+  "updateFailed": {
+    "message": "更新失败"
+  },
+  "popupUnavailable": {
+    "message": "无法在这里检查此页面。"
+  },
+  "listStatusError": {
+    "message": "更新失败：{ERROR}"
+  },
+  "listStatusBundled": {
+    "message": "正在使用内置备用数据"
+  },
+  "listKindSearch": {
+    "message": "搜索"
+  },
+  "listKindYoutube": {
+    "message": "YouTube"
+  },
+  "listKindMixed": {
+    "message": "搜索 + YouTube"
+  },
+  "listSourceLabel": {
+    "message": "来源"
+  },
+  "listUrlLabel": {
+    "message": "直接文件"
+  },
+  "optionsLead": {
+    "message": "调整 SlopSieve 要隐藏什么。一切都在本地完成，每个名单都可以由你检查。"
+  },
+  "generalIntro": {
+    "message": "简单说：默认多隐藏一点，把“显示”按钮放在手边，并且任何被隐藏的内容都只需一次点击就能找回。"
+  },
+  "generalNote": {
+    "message": "这些开关会立即对已打开的标签页生效。"
+  },
+  "updateFailedHint": {
+    "message": "更新失败时会保留名单的上一份副本。请稍后重试，GitHub 可能正在限流。"
+  },
+  "listSourceNotice": {
+    "message": "第三方名单直接从其维护者处获取，不属于 SlopSieve 仓库。其数据适用各自的许可证。"
+  },
+  "recentUpdates": {
+    "message": "最近一次检查更新：{TIME}"
+  },
+  "aboutBuiltWith": {
+    "message": "为仍然愿意阅读互联网的人而做。"
+  },
+  "noListsEnabled": {
+    "message": "没有启用任何名单，当前只应用你的自定义规则。"
+  },
+  "settingsSaved": {
+    "message": "已保存"
+  },
+  "blockSiteNote": {
+    "message": "这会在搜索结果中隐藏此站点，但不会阻止直接访问。"
+  },
+  "enabledListsCount": {
+    "message": "已启用 {ENABLED} / {TOTAL}"
+  }
+}

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SlopSieve</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body class="options-body">
+    <div class="opt-shell">
+      <aside class="opt-side">
+        <div class="side-top">
+          <a class="brand" id="brandHome" href="#" target="_blank" rel="noopener noreferrer">
+            <img src="icons/icon-32.png" alt="" width="32" height="32" />
+            <span data-i18n="extName">SlopSieve</span>
+          </a>
+          <p class="side-kicker">Sieve the slop.</p>
+        </div>
+
+        <nav class="opt-tabs" role="tablist" aria-orientation="vertical" aria-label="Sections">
+          <button class="tab is-active" id="tab-general" role="tab" aria-selected="true" aria-controls="panel-general" data-tab="general" type="button">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 5v4M8 15v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span data-i18n="navGeneral"></span>
+          </button>
+          <button class="tab" id="tab-lists" role="tab" aria-selected="false" aria-controls="panel-lists" data-tab="lists" type="button">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <circle cx="4" cy="6" r="1.2" fill="currentColor" />
+              <circle cx="4" cy="12" r="1.2" fill="currentColor" />
+              <circle cx="4" cy="18" r="1.2" fill="currentColor" />
+            </svg>
+            <span data-i18n="navLists"></span>
+          </button>
+          <button class="tab" id="tab-rules" role="tab" aria-selected="false" aria-controls="panel-rules" data-tab="rules" type="button">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 6h16M4 12h9M4 18h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="m16 11 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span data-i18n="navRules"></span>
+          </button>
+          <button class="tab" id="tab-about" role="tab" aria-selected="false" aria-controls="panel-about" data-tab="about" type="button">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" />
+              <path d="M12 11v5M12 7.7v.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+            </svg>
+            <span data-i18n="navAbout"></span>
+          </button>
+        </nav>
+
+        <div class="side-bottom">
+          <span class="chip" id="sideVersion">v1.0.0</span>
+          <span class="chip">MIT</span>
+          <span class="side-privacy" data-i18n="aboutNoTelemetry"></span>
+        </div>
+      </aside>
+
+      <main class="opt-main">
+        <header class="opt-head">
+          <div>
+            <p class="eyebrow" data-i18n="extName"></p>
+            <h1 data-i18n="optionsTitle"></h1>
+            <p class="lead" data-i18n="optionsLead"></p>
+          </div>
+          <a class="btn" id="githubLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="aboutViewSource"></a>
+        </header>
+
+        <section class="tab-panel" id="panel-general" role="tabpanel" aria-labelledby="tab-general">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <p class="eyebrow" data-i18n="sectionHide"></p>
+                <p class="card-intro" data-i18n="generalIntro"></p>
+              </div>
+            </div>
+            <div class="settings">
+              <div class="setting-row setting-master">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingEnabledLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingEnabledDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="enabled" data-i18n-aria-label="settingEnabledLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingOverviewsLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingOverviewsDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="hideAiOverviews" data-i18n-aria-label="settingOverviewsLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingSearchLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingSearchDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="blockSearchResults" data-i18n-aria-label="settingSearchLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingYoutubeLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingYoutubeDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="blockYouTube" data-i18n-aria-label="settingYoutubeLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingShortsLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingShortsDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="hideShorts" data-i18n-aria-label="settingShortsLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingToastLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingToastDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="showToast" data-i18n-aria-label="settingToastLabel"></button>
+              </div>
+              <div class="setting-row">
+                <div>
+                  <h2 class="setting-title" data-i18n="settingLabelsLabel"></h2>
+                  <p class="setting-desc" data-i18n="settingLabelsDesc"></p>
+                </div>
+                <button class="ss-switch" type="button" role="switch" data-setting="showDisclosureLabels" data-i18n-aria-label="settingLabelsLabel"></button>
+              </div>
+            </div>
+            <p class="card-foot" data-i18n="generalNote"></p>
+          </div>
+
+          <div class="two-col">
+            <div class="card">
+              <p class="eyebrow" data-i18n="sectionStats"></p>
+              <div class="stat-big mono" id="statsBig">0</div>
+              <p class="stat-label" data-i18n="statsLabel"></p>
+              <p class="setting-desc" data-i18n="statsNote"></p>
+              <button class="btn btn-sm btn-ghost danger" id="resetStats" type="button" data-i18n="resetStats"></button>
+            </div>
+            <div class="card">
+              <p class="eyebrow" data-i18n="sectionUpdates"></p>
+              <p class="card-intro" data-i18n="updateHelp"></p>
+              <div class="inline-actions">
+                <button class="btn btn-sm btn-primary" id="updateNow" type="button" data-i18n="updateNow"></button>
+                <span class="small-status" id="updateStatusOptions" aria-live="polite"></span>
+              </div>
+              <p class="setting-desc" data-i18n="updateFailedHint"></p>
+            </div>
+          </div>
+
+          <p class="callout" data-i18n="settingLabelsNote"></p>
+        </section>
+
+        <section class="tab-panel" id="panel-lists" role="tabpanel" aria-labelledby="tab-lists" hidden>
+          <div class="section-head">
+            <div>
+              <p class="eyebrow" data-i18n="navLists"></p>
+              <h2 data-i18n="listsHeading"></h2>
+              <p class="section-help" data-i18n="listsHelp"></p>
+            </div>
+            <span class="chip" id="listSummary"></span>
+          </div>
+          <div id="listCards" class="list-stack"></div>
+
+          <div class="card add-list-card">
+            <div class="card-head">
+              <h2 data-i18n="addListHeading"></h2>
+              <p class="card-intro" data-i18n="addListHelp"></p>
+            </div>
+            <form id="addListForm" class="form-grid" novalidate>
+              <label class="field">
+                <span data-i18n="addListName"></span>
+                <input id="addListName" name="name" type="text" autocomplete="off" maxlength="80" />
+              </label>
+              <label class="field field-grow">
+                <span data-i18n="addListUrl"></span>
+                <input id="addListUrl" name="url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://example.com/list.txt" />
+              </label>
+              <button class="btn btn-primary" id="addListButton" type="submit" data-i18n="addListButton"></button>
+            </form>
+            <p class="small-status" id="addListStatus" role="status"></p>
+            <p class="card-foot" data-i18n="listSourceNotice"></p>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-rules" role="tabpanel" aria-labelledby="tab-rules" hidden>
+          <div class="card">
+            <div class="card-head">
+              <p class="eyebrow" data-i18n="navRules"></p>
+              <h2 data-i18n="rulesHeading"></h2>
+              <p class="card-intro" data-i18n="rulesHelp"></p>
+            </div>
+            <p class="callout" data-i18n="rulesAllowWins"></p>
+            <div class="rules-grid">
+              <label class="field">
+                <span data-i18n="rulesBlockedDomains"></span>
+                <textarea id="rulesBlockedDomains" rows="6" spellcheck="false" placeholder="example.com&#10;medium.com/@account"></textarea>
+                <small data-i18n="rulesDomainsHelp"></small>
+              </label>
+              <label class="field">
+                <span data-i18n="rulesAllowedDomains"></span>
+                <textarea id="rulesAllowedDomains" rows="6" spellcheck="false" placeholder="example.com"></textarea>
+                <small data-i18n="rulesDomainsHelp"></small>
+              </label>
+              <label class="field">
+                <span data-i18n="rulesBlockedChannels"></span>
+                <textarea id="rulesBlockedChannels" rows="5" spellcheck="false" placeholder="@channelhandle&#10;UCxxxxxxxxxxxxxxxxxxxxxx"></textarea>
+                <small data-i18n="rulesChannelsHelp"></small>
+              </label>
+              <label class="field">
+                <span data-i18n="rulesAllowedChannels"></span>
+                <textarea id="rulesAllowedChannels" rows="5" spellcheck="false" placeholder="@channelhandle"></textarea>
+                <small data-i18n="rulesChannelsHelp"></small>
+              </label>
+            </div>
+            <div class="inline-actions">
+              <button class="btn btn-primary" id="saveRules" type="button" data-i18n="rulesSave"></button>
+              <span class="small-status" id="rulesStatus" role="status"></span>
+            </div>
+            <p class="form-error" id="rulesError" role="alert" hidden></p>
+          </div>
+
+          <div class="card">
+            <p class="eyebrow" data-i18n="dataHeading"></p>
+            <div class="inline-actions">
+              <button class="btn" id="exportData" type="button" data-i18n="exportData"></button>
+              <button class="btn" id="importData" type="button" data-i18n="importData"></button>
+              <input id="importFile" type="file" accept="application/json,.json" hidden />
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about" hidden>
+          <div class="card about-card">
+            <p class="eyebrow" data-i18n="navAbout"></p>
+            <h2 class="about-title" data-i18n="aboutHeading"></h2>
+            <p data-i18n="aboutText1"></p>
+            <p data-i18n="aboutText2"></p>
+            <p class="about-privacy" data-i18n="aboutPrivacy"></p>
+            <p class="about-privacy" data-i18n="aboutLicense"></p>
+            <div class="about-links">
+              <a class="btn btn-sm" id="aboutSource" href="#" target="_blank" rel="noopener noreferrer" data-i18n="aboutViewSource"></a>
+              <a class="btn btn-sm" id="aboutLists" href="#" target="_blank" rel="noopener noreferrer" data-i18n="aboutViewLists"></a>
+              <a class="btn btn-sm" id="aboutHome" href="#" target="_blank" rel="noopener noreferrer" data-i18n="extName"></a>
+            </div>
+            <p class="about-version mono" id="aboutVersion"></p>
+            <p class="about-built" data-i18n="aboutBuiltWith"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="toast-msg" id="toast" role="status" aria-live="polite" hidden></div>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "name": "SlopSieve Community",
+  "description": "Human-reviewed AI content farms and slop sites reported by the SlopSieve community. Every entry carries evidence. Additions happen through GitHub issues and pull requests.",
+  "homepage": "https://github.com/xiaoy-ovo/slopsieve",
+  "license": "GPL-3.0-only",
+  "version": "2026.12.27",
+  "updated": "2026-12-27",
+  "credits": "Initial entries were identified with the help of the AI uBlock Blacklist by alvi-se (GPL-3.0-only) and its linked public evidence.",
+  "entries": [
+    {
+      "type": "domain",
+      "pattern": "linuxsecurity.com",
+      "reason": "AI-generated filler articles presented as security news",
+      "category": "content-farm",
+      "evidence": [
+        "https://techrights.org/n/2025/07/25/Slopwatch_LinuxTechLab_linuxsecurity_com_LinuxIac_and_More.shtml",
+        "https://techrights.org/n/2026/01/19/LinuxSecurity_and_Linuxiac_Are_Still_Slopfarms_Even_Anthony_Pel.shtml"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "salivity.github.io",
+      "reason": "AI-generated tutorial content farm",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/pull/98"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "ubos.tech",
+      "reason": "Company blog publishing mass AI-generated filler",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/issues/89#issue-5545382444"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "chyshkala.com",
+      "reason": "Company blog publishing mass AI-generated filler",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/issues/89#issue-5545382444"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "linuxvox.com",
+      "reason": "AI-generated Linux tutorial farm",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/commit/cf2d552b6bbefa98a3b6f579009eee6d9df3db68"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "w3tutorials.net",
+      "reason": "AI-generated programming tutorials",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/pull/38"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "javaspring.net",
+      "reason": "AI-generated programming tutorials",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/pull/40"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "codestudy.net",
+      "reason": "AI-generated programming tutorials",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/issues/329"
+      ]
+    },
+    {
+      "type": "domain",
+      "pattern": "codegenes.net",
+      "reason": "AI-generated programming tutorials",
+      "category": "content-farm",
+      "evidence": [
+        "https://github.com/alvi-se/ai-ublock-blacklist/pull/23"
+      ]
+    }
+  ]
+}

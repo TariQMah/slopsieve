@@ -1,0 +1,515 @@
+{
+  "extName": {
+    "message": "SlopSieve"
+  },
+  "extDescription": {
+    "message": "Hide AI Overviews, block known AI slop in search, and filter AI content farms on YouTube. Local, open source, no telemetry."
+  },
+  "actionTitle": {
+    "message": "SlopSieve — sieve the slop"
+  },
+  "statusOn": {
+    "message": "Sieve is on"
+  },
+  "statusOff": {
+    "message": "Sieve is off"
+  },
+  "statusOnDesc": {
+    "message": "Hiding slop while you browse."
+  },
+  "statusOffDesc": {
+    "message": "Taking a break. Nothing is hidden."
+  },
+  "thisPage": {
+    "message": "This page"
+  },
+  "pageTypeSearch": {
+    "message": "Search results"
+  },
+  "pageTypeYoutube": {
+    "message": "YouTube"
+  },
+  "pageTypeSite": {
+    "message": "Site check"
+  },
+  "pageTypeOther": {
+    "message": "Page"
+  },
+  "hiddenSummary": {
+    "message": "Sieve hid {COUNT} slop items on this page"
+  },
+  "hiddenSummaryOne": {
+    "message": "Sieve hid 1 slop item on this page"
+  },
+  "nothingHidden": {
+    "message": "Nothing hidden here yet."
+  },
+  "siteListedBy": {
+    "message": "Listed by {SOURCE}"
+  },
+  "siteAllowed": {
+    "message": "You've allowed this site in search."
+  },
+  "siteClean": {
+    "message": "Not on a slop list."
+  },
+  "channelListedBy": {
+    "message": "This channel is listed by {SOURCE}"
+  },
+  "channelAllowed": {
+    "message": "You've allowed this channel."
+  },
+  "channelClean": {
+    "message": "This channel isn't on a list."
+  },
+  "showHidden": {
+    "message": "Show hidden"
+  },
+  "hideAgain": {
+    "message": "Hide again"
+  },
+  "blockSite": {
+    "message": "Block site"
+  },
+  "allowSite": {
+    "message": "Allow site"
+  },
+  "blockChannel": {
+    "message": "Block channel"
+  },
+  "allowChannel": {
+    "message": "Allow channel"
+  },
+  "reportSlop": {
+    "message": "Report slop"
+  },
+  "copyReport": {
+    "message": "Copy report"
+  },
+  "reportCopied": {
+    "message": "Report copied to clipboard"
+  },
+  "reportCopyFailed": {
+    "message": "Couldn't copy. Use Report slop instead."
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "updateLists": {
+    "message": "Update lists"
+  },
+  "updatingLists": {
+    "message": "Updating lists…"
+  },
+  "listsNever": {
+    "message": "Lists not downloaded yet"
+  },
+  "listsFailed": {
+    "message": "{COUNT} list updates failed"
+  },
+  "statsTotal": {
+    "message": "{COUNT} slop items sieved all time"
+  },
+  "statsTotalOne": {
+    "message": "1 slop item sieved all time"
+  },
+  "quickSwitches": {
+    "message": "Quick switches"
+  },
+  "toggleOverviews": {
+    "message": "AI Overviews"
+  },
+  "toggleSearch": {
+    "message": "Search slop"
+  },
+  "toggleYoutube": {
+    "message": "YouTube channels"
+  },
+  "toggleShorts": {
+    "message": "Shorts"
+  },
+  "footerNote": {
+    "message": "No accounts. No telemetry. No page uploads."
+  },
+  "pageChecking": {
+    "message": "Checking this page…"
+  },
+  "disclosureFound": {
+    "message": "AI disclosure language found"
+  },
+  "disclosureNone": {
+    "message": "No explicit AI disclosure found."
+  },
+  "metaFound": {
+    "message": "AI-related meta tags found"
+  },
+  "probePrivacy": {
+    "message": "This check runs only after you open the popup."
+  },
+  "toastHidden": {
+    "message": "Sieve hid {COUNT} slop items here"
+  },
+  "toastHiddenOne": {
+    "message": "Sieve hid 1 slop item here"
+  },
+  "toastShow": {
+    "message": "Show"
+  },
+  "toastHideAgain": {
+    "message": "Hide again"
+  },
+  "toastClose": {
+    "message": "Close"
+  },
+  "channelBanner": {
+    "message": "This channel is on the SlopSieve list."
+  },
+  "optionsTitle": {
+    "message": "SlopSieve settings"
+  },
+  "navGeneral": {
+    "message": "General"
+  },
+  "navLists": {
+    "message": "Lists"
+  },
+  "navRules": {
+    "message": "Your rules"
+  },
+  "navAbout": {
+    "message": "About"
+  },
+  "sectionHide": {
+    "message": "What to hide"
+  },
+  "sectionUpdates": {
+    "message": "List updates"
+  },
+  "sectionStats": {
+    "message": "Local counters"
+  },
+  "settingEnabledLabel": {
+    "message": "Sieve enabled"
+  },
+  "settingEnabledDesc": {
+    "message": "Master switch. Turn it off to browse untouched."
+  },
+  "settingOverviewsLabel": {
+    "message": "Hide Google AI Overviews"
+  },
+  "settingOverviewsDesc": {
+    "message": "Remove AI-generated answer boxes from Google search results. Best-effort: Google changes its markup often."
+  },
+  "settingSearchLabel": {
+    "message": "Block slop in search results"
+  },
+  "settingSearchDesc": {
+    "message": "Hide results from sites on enabled lists on Google, Bing, DuckDuckGo, Brave, Startpage, Ecosia, Qwant, Mojeek, Yandex and Kagi."
+  },
+  "settingYoutubeLabel": {
+    "message": "Filter slop on YouTube"
+  },
+  "settingYoutubeDesc": {
+    "message": "Hide videos from channels on enabled lists in feeds, search, sidebars and channel pages."
+  },
+  "settingShortsLabel": {
+    "message": "Hide YouTube Shorts shelves"
+  },
+  "settingShortsDesc": {
+    "message": "A bonus switch for a quieter YouTube home and subscription feed."
+  },
+  "settingToastLabel": {
+    "message": "Show on-page feedback"
+  },
+  "settingToastDesc": {
+    "message": "Show a small card when something is hidden, with a Show button."
+  },
+  "settingLabelsLabel": {
+    "message": "Show page-check labels"
+  },
+  "settingLabelsDesc": {
+    "message": "In the popup, show explicit AI disclosure language found on the current page. Informational only."
+  },
+  "settingLabelsNote": {
+    "message": "SlopSieve is not an AI detector. Labels report explicit disclosure language; they never decide that a page is slop."
+  },
+  "updateNow": {
+    "message": "Update lists now"
+  },
+  "updateHelp": {
+    "message": "Lists refresh automatically every 24 hours. Each list keeps its own license and source."
+  },
+  "statsLabel": {
+    "message": "Items hidden"
+  },
+  "statsNote": {
+    "message": "Counted locally on this device. No page URLs, titles or search terms are stored."
+  },
+  "resetStats": {
+    "message": "Reset counters"
+  },
+  "resetStatsConfirm": {
+    "message": "Reset your local counters? This cannot be undone."
+  },
+  "listsHeading": {
+    "message": "List sources"
+  },
+  "listsHelp": {
+    "message": "Lists are plain text or JSON, fetched from their maintainers. You choose which ones to trust. Third-party lists keep their own licenses."
+  },
+  "listEntries": {
+    "message": "{COUNT} rules"
+  },
+  "listNever": {
+    "message": "Not downloaded yet"
+  },
+  "listLicense": {
+    "message": "License: {LICENSE}"
+  },
+  "listBundled": {
+    "message": "Bundled fallback available"
+  },
+  "listRemove": {
+    "message": "Remove"
+  },
+  "listRemoveConfirm": {
+    "message": "Remove this custom list?"
+  },
+  "listRefresh": {
+    "message": "Refresh"
+  },
+  "listOn": {
+    "message": "On"
+  },
+  "listOff": {
+    "message": "Off"
+  },
+  "addListHeading": {
+    "message": "Add a custom list"
+  },
+  "addListHelp": {
+    "message": "Paste an HTTPS URL to a uBlacklist file, uBlock domain list, AiSList-style channel list, or SlopSieve JSON list."
+  },
+  "addListName": {
+    "message": "Name"
+  },
+  "addListUrl": {
+    "message": "List URL"
+  },
+  "addListButton": {
+    "message": "Add list"
+  },
+  "addListAdded": {
+    "message": "List added. Fetching it now…"
+  },
+  "addListFailed": {
+    "message": "Couldn't add the list."
+  },
+  "addListBadUrl": {
+    "message": "Enter a valid HTTPS URL."
+  },
+  "addListPermission": {
+    "message": "SlopSieve needs permission to fetch that host. Please allow it and try again."
+  },
+  "addListDuplicate": {
+    "message": "A list with that URL already exists."
+  },
+  "rulesHeading": {
+    "message": "Your rules"
+  },
+  "rulesHelp": {
+    "message": "One rule per line. Allow rules always win. Blocking a site here hides it in search results; it does not block direct visits."
+  },
+  "rulesBlockedDomains": {
+    "message": "Extra sites to hide in search"
+  },
+  "rulesAllowedDomains": {
+    "message": "Sites to always allow"
+  },
+  "rulesBlockedChannels": {
+    "message": "YouTube channels to hide"
+  },
+  "rulesAllowedChannels": {
+    "message": "YouTube channels to always allow"
+  },
+  "rulesDomainsHelp": {
+    "message": "Examples: example.com or medium.com/@account"
+  },
+  "rulesChannelsHelp": {
+    "message": "Examples: @channelhandle or UCxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "rulesAllowWins": {
+    "message": "An allow rule overrides every list and every block rule."
+  },
+  "rulesSave": {
+    "message": "Save rules"
+  },
+  "rulesSaved": {
+    "message": "Rules saved"
+  },
+  "rulesSaveFailed": {
+    "message": "Couldn't save rules."
+  },
+  "dataHeading": {
+    "message": "Your data"
+  },
+  "exportData": {
+    "message": "Export settings"
+  },
+  "importData": {
+    "message": "Import settings"
+  },
+  "importFailed": {
+    "message": "That file isn't a SlopSieve settings export."
+  },
+  "importDone": {
+    "message": "Settings imported."
+  },
+  "aboutHeading": {
+    "message": "About SlopSieve"
+  },
+  "aboutText1": {
+    "message": "The web is being flooded with mass-produced, low-effort AI content. SlopSieve is a small, local tool to push back: it reads public community lists, hides matching search results, filters listed YouTube channels, and removes Google's AI Overview boxes."
+  },
+  "aboutText2": {
+    "message": "It is deliberately not an AI detector. A list match is a human decision with public evidence, and the full list is always one click away."
+  },
+  "aboutPrivacy": {
+    "message": "Privacy: no accounts, no analytics, no telemetry, no page uploads. Lists are downloaded from GitHub; reports are GitHub issues you choose to submit."
+  },
+  "aboutLicense": {
+    "message": "SlopSieve code is MIT licensed. Recommended third-party lists keep their own licenses (GPL-3.0, CC BY-NC 4.0)."
+  },
+  "aboutVersion": {
+    "message": "Version"
+  },
+  "aboutViewSource": {
+    "message": "View source"
+  },
+  "aboutViewLists": {
+    "message": "List contribution guide"
+  },
+  "aboutNoTelemetry": {
+    "message": "No telemetry · No server · No account"
+  },
+  "welcomeHeading": {
+    "message": "The web, minus the slop."
+  },
+  "welcomeLead": {
+    "message": "SlopSieve hides AI Overviews, filters listed AI slop sites and YouTube channels, and stays out of your way. Everything happens locally in your browser."
+  },
+  "welcomeStepOneTitle": {
+    "message": "One switch, three jobs"
+  },
+  "welcomeStepOneDesc": {
+    "message": "Hide Google AI Overviews, remove slop domains from search, and filter AI content farms on YouTube."
+  },
+  "welcomeStepTwoTitle": {
+    "message": "Lists you can read"
+  },
+  "welcomeStepTwoDesc": {
+    "message": "Each rule comes from a public list with its own source and license. You can disable, allowlist, or add your own at any time."
+  },
+  "welcomeStepThreeTitle": {
+    "message": "Nothing leaves your browser"
+  },
+  "welcomeStepThreeDesc": {
+    "message": "No account, no server, no telemetry. SlopSieve only downloads list files and shows you a local count."
+  },
+  "welcomeListsHeading": {
+    "message": "Recommended lists"
+  },
+  "welcomeListsLoading": {
+    "message": "Fetching lists…"
+  },
+  "welcomeListsDone": {
+    "message": "Lists are ready."
+  },
+  "welcomeListsFailed": {
+    "message": "Some lists couldn't be fetched. The bundled list still works, and SlopSieve will retry automatically."
+  },
+  "welcomePinTitle": {
+    "message": "Pin SlopSieve to your toolbar"
+  },
+  "welcomePinDesc": {
+    "message": "Click the puzzle-piece icon in your browser toolbar and pin SlopSieve. Then open it on any search page or YouTube to see what it did."
+  },
+  "welcomeOpenSettings": {
+    "message": "Open settings"
+  },
+  "welcomeStart": {
+    "message": "Start browsing"
+  },
+  "welcomeSkip": {
+    "message": "Skip"
+  },
+  "sourceCustom": {
+    "message": "your rules"
+  },
+  "stopAllowing": {
+    "message": "Stop allowing"
+  },
+  "updateDone": {
+    "message": "Lists updated"
+  },
+  "updateFailed": {
+    "message": "Update failed"
+  },
+  "popupUnavailable": {
+    "message": "This page can't be checked here."
+  },
+  "listStatusError": {
+    "message": "Update failed: {ERROR}"
+  },
+  "listStatusBundled": {
+    "message": "Using the bundled copy"
+  },
+  "listKindSearch": {
+    "message": "Search"
+  },
+  "listKindYoutube": {
+    "message": "YouTube"
+  },
+  "listKindMixed": {
+    "message": "Search + YouTube"
+  },
+  "listSourceLabel": {
+    "message": "Source"
+  },
+  "listUrlLabel": {
+    "message": "Direct file"
+  },
+  "optionsLead": {
+    "message": "Tune what SlopSieve hides. Everything is local, and every list is yours to inspect."
+  },
+  "generalIntro": {
+    "message": "The short version: hide more by default, keep a Show button nearby, and never let a hidden item be more than one click away."
+  },
+  "generalNote": {
+    "message": "These switches take effect on open tabs immediately."
+  },
+  "updateFailedHint": {
+    "message": "A failed update keeps the previous copy of the list. Try again in a minute; GitHub may be rate-limiting."
+  },
+  "listSourceNotice": {
+    "message": "Third-party lists are fetched from their maintainers and are not part of the SlopSieve repository. Their licenses apply to their data."
+  },
+  "recentUpdates": {
+    "message": "Last update check: {TIME}"
+  },
+  "aboutBuiltWith": {
+    "message": "Built for people who still want to read the web."
+  },
+  "noListsEnabled": {
+    "message": "No lists are enabled. Only your own rules apply."
+  },
+  "settingsSaved": {
+    "message": "Saved"
+  },
+  "blockSiteNote": {
+    "message": "This hides the site in search results. Direct visits are never blocked."
+  },
+  "enabledListsCount": {
+    "message": "{ENABLED} of {TOTAL} enabled"
+  }
+}
