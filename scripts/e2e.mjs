@@ -65,7 +65,7 @@ async function evalInWorker(wsUrl, expression) {
 let browser;
 try {
   let extensionId;
-  for (let attempt = 0; attempt < 20 && !extensionId; attempt++) {
+  for (let attempt = 0; attempt < 60 && !extensionId; attempt++) {
     try {
       const targets = await cdpJson('/json/list');
       for (const target of targets.filter((t) => t.type === 'service_worker')) {
@@ -81,7 +81,7 @@ try {
     } catch {
       // Chrome still starting
     }
-    if (!extensionId) await new Promise((resolve) => setTimeout(resolve, 300));
+    if (!extensionId) await new Promise((resolve) => setTimeout(resolve, 500));
   }
   if (!extensionId) throw new Error('SlopSieve service worker did not load');
   console.log('extension id:', extensionId);
